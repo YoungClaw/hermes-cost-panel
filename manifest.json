@@ -1,0 +1,8 @@
+{
+  "name": "cost-panel",
+  "label": "用量费用",
+  "description": "今日 0 点起的收费/免费用量与花费 + DeepSeek 余额（桌面右侧面板的数据源）",
+  "icon": "Graph",
+  "version": "1.0.0",
+  "api": "plugin_api.py"
+}

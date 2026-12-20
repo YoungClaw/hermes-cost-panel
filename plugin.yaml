@@ -1,0 +1,5 @@
+name: cost-panel
+version: 1.0.0
+description: "Usage panel backend for Hermes Agent: today's delta (snapshot-diff, midnight-safe) + per-model/per-task tokens + last 7 days + lifetime totals + optional DeepSeek balance. Feeds the desktop usage panel."
+author: YoungClaw
+kind: backend
